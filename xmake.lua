@@ -1,12 +1,12 @@
 add_rules("mode.debug", "mode.release")
 
-add_requires("raylib", { system = false })
+add_requires("libsdl3")
 
 target("ripples")
-    set_kind("binary")
-    add_files("src/*.c")
-    add_includedirs("src/")
-    add_headerfiles("src/rH.h")
+set_kind("binary")
+add_files("src/*.c")
+add_files("src/**/*.c")
+add_includedirs("src/")
+add_headerfiles("src/rH.h")
 
-    add_packages("raylib")
-
+add_packages("libsdl3")

@@ -1,6 +1,6 @@
-#include <stdio.h>
+#include <rH.h>
 
 int main(int argc, char **argv) {
-    printf("hello world!\n");
+    run_window();
     return 0;
 }
