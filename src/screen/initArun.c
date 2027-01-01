@@ -1,3 +1,4 @@
+#include "SDL3/SDL.h"
 #include <rH.h>
 #include <stdbool.h>
 #include <stdio.h>
