@@ -2,6 +2,7 @@
 #define RH_H
 
 #include "SDL3/SDL.h"
+#include "SDL3/SDL_render.h"
 #include <stdbool.h>
 
 //-------------------------initArun.c----------------------------
@@ -16,6 +17,17 @@ extern SDL_Renderer *renderer;
 
 //-------------------------rinit.c----------------------------
 
-extern double *rcanvas;
+extern double *renv;
+extern SDL_Texture *rpix;
+extern void rinit();
+extern void rcomp();
+extern void rdraw();
+extern void rend();
+
+//-------------------------ripples.c----------------------------
+
+extern double r_func(double *np);
+extern double deX;
+extern double roffset;
 
 #endif
